@@ -18,13 +18,13 @@ class VizmoSeatBooker {
     if (currentHour >= 18) {
       now.setDate(now.getDate() + 1);
     }
-    
+     
     // Skip weekends
     while (now.getDay() === 0 || now.getDay() === 6) {
       now.setDate(now.getDate() + 1);
     }
     
-    return now.toISOString().split("T")[0] + "T00:00:00.000Z";
+    return now.toISOString().split("T")[0] + "T01:30:00.000Z";
   }
 
   async login() {
